@@ -1,0 +1,5 @@
+kiroginx
+*.o
+.git
+.DS_Store
+*.log
